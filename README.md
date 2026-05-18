@@ -1,16 +1,17 @@
-## Hi there 👋
+# Matt Wood
 
-<!--
-**M4ttW00d/M4ttW00d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of
+<br>
+<a href="https://www.flexmesh.co.uk">
+  <img src="https://flexmesh.co.uk/assets/logo.png" alt="FlexMesh" width="500">
+</a>
 
-Here are some ideas to get you started:
+Battery-integrated, drop-ready mesh WiFi nodes for demanding environments where conventional networks fail.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Contact
+
+- **FlexMesh** — [matt@flexmesh.co.uk](mailto:matt@flexmesh.co.uk)
+- **Personal** — [matthew.james.wood02@gmail.com](mailto:matthew.james.wood02@gmail.com)
+- **Website** — [www.FlexMesh.co.uk](https://www.flexmesh.co.uk)
+- **LinkedIn** — https://www.linkedin.com/in/matt-wood-bristol
