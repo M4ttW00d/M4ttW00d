@@ -3,7 +3,7 @@
 Founder of
 <br>
 <a href="https://www.flexmesh.co.uk">
-  <img src="https://flexmesh.co.uk/assets/logo.png" alt="FlexMesh" width="500">
+  <img width="500" alt="logo" src="https://github.com/user-attachments/assets/e6e378ed-ccb3-450b-b270-c51d6d35311e" />
 </a>
 
 Battery-integrated, drop-ready mesh WiFi nodes for demanding environments where conventional networks fail.
