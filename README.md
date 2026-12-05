@@ -6,7 +6,7 @@
 </a>
 
 Battery-integrated, drop-ready mesh WiFi nodes for demanding environments where conventional networks fail.
-### Also Creator of
+### Also Creator and Co-founder of
 <br>
 <a href="https://github.com/dojouk/dojo">
   <picture>
